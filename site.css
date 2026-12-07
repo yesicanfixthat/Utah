@@ -373,3 +373,29 @@ img { max-width: 100%; }
 .rs-apply .rs-check { display: flex; align-items: center; gap: 8px; font-weight: 600; margin: 0; }
 .rs-apply .rs-check input { width: 22px; height: 22px; }
 .rs-apply .row { display: flex; }
+
+/* Fold-up sections on Homeowner Resources (phone-friendly) */
+details.rs-fold{background:#fff;border:1px solid #DCE2EA;border-radius:14px;overflow:hidden}
+.rs-alt details.rs-fold{background:#fff}
+details.rs-fold>summary{list-style:none;cursor:pointer;padding:18px 56px 18px 20px;position:relative;display:block}
+details.rs-fold>summary::-webkit-details-marker{display:none}
+details.rs-fold>summary .rs-h2{margin:0;font-size:clamp(24px,4.6vw,34px)}
+details.rs-fold>summary .rs-fold-s{display:block;color:#55606F;margin-top:4px;font-size:16px}
+details.rs-fold>summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:#F36A22;color:#fff;font:700 24px/34px Arial,sans-serif;text-align:center}
+details.rs-fold[open]>summary::after{content:"\2212"}
+details.rs-fold>summary:focus-visible{outline:3px solid #36649D;outline-offset:-3px}
+.rs-fold-b{padding:0 20px 22px}
+details.rs-subfold{margin-top:18px;border-top:1px solid #DCE2EA;padding-top:12px}
+details.rs-subfold>summary{cursor:pointer;font-weight:700;color:#1F4575;font-size:17px}
+section.block:has(> .wrap > details.rs-fold){padding-top:14px;padding-bottom:14px}
+
+/* Phones: swipe the project photos sideways and keep blog cards compact */
+@media (max-width:700px){
+  .rs-swipe{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+  .rs-swipe>figure{flex:0 0 78%;scroll-snap-align:start;margin:0}
+  .rs-latest .rs-post{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:start;padding:10px}
+  .rs-latest .rs-post img{width:96px;height:96px;object-fit:cover;border-radius:8px}
+  .rs-latest .rs-post div{padding:0}
+  .rs-latest .rs-post h3{font-size:19px;margin:4px 0}
+  .rs-latest .rs-post p{font-size:15px;margin:0}
+}
