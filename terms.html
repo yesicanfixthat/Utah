@@ -29,6 +29,12 @@
   .policy .muted{color:var(--muted)}
   .policy .box{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:4px;padding:16px 20px}
 </style>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVZKSRMXBJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZVZKSRMXBJ');
+/* send the same button taps GoatCounter counts to GA4 too */
+(function(){var w=window;var t=setInterval(function(){if(!w.goatcounter||!w.goatcounter.count||w.goatcounter._ga)return;var o=w.goatcounter.count;w.goatcounter.count=function(v){try{if(v&&v.event)gtag('event',String(v.path).replace(/[^a-z0-9_]/gi,'_').slice(0,40),{link_text:v.title||''});}catch(e){}return o.apply(this,arguments);};w.goatcounter._ga=1;clearInterval(t);},300);setTimeout(function(){clearInterval(t);},15000);})();
+</script>
 </head>
 <body>
 <div class="tape" aria-hidden="true"></div>

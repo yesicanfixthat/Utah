@@ -22,6 +22,12 @@
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Homeowner Resources", "url": "https://icanfixthatut.com/home-resources.html", "description": "Free home maintenance tips, printable checklists, calculators and Utah seasonal tips for Northern Utah homeowners.", "publisher": {"@type": "Organization", "name": "Yes, I Can Fix That", "url": "https://icanfixthatut.com/"}, "hasPart": [{"@type": "Article", "headline": "Find your main water shutoff before you need it", "url": "https://icanfixthatut.com/blog-find-your-water-shutoff.html"}, {"@type": "Article", "headline": "Keep your pipes from freezing this winter", "url": "https://icanfixthatut.com/blog-keep-pipes-from-freezing.html"}, {"@type": "Article", "headline": "Fix a door that sticks or won't latch", "url": "https://icanfixthatut.com/blog-fix-a-sticking-door.html"}, {"@type": "Article", "headline": "Visiting a parent for the holidays? Take a 10-minute safety walk-through", "url": "https://icanfixthatut.com/blog-holiday-home-safety-walkthrough.html"}]}</script>
 <link rel="alternate" type="application/rss+xml" title="Yes, I Can Fix That Utah homeowner blog" href="https://icanfixthatut.com/feed.xml">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVZKSRMXBJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ZVZKSRMXBJ');
+/* send the same button taps GoatCounter counts to GA4 too */
+(function(){var w=window;var t=setInterval(function(){if(!w.goatcounter||!w.goatcounter.count||w.goatcounter._ga)return;var o=w.goatcounter.count;w.goatcounter.count=function(v){try{if(v&&v.event)gtag('event',String(v.path).replace(/[^a-z0-9_]/gi,'_').slice(0,40),{link_text:v.title||''});}catch(e){}return o.apply(this,arguments);};w.goatcounter._ga=1;clearInterval(t);},300);setTimeout(function(){clearInterval(t);},15000);})();
+</script>
 </head>
 <body>
 <div class="tape" aria-hidden="true"></div>
@@ -169,9 +175,29 @@
 
 <section class="block" id="pros"><div class="wrap">
   <h2 class="rs-h2">Trusted Local Pros</h2>
-  <p class="rs-sub">When a job is outside what we do, we point you to independent local businesses we trust.</p>
-  <div class="rs-grid3"><div class="rs-card"><span class="tag o">Electrician</span><h3>Creekside Electric</h3></div><div class="rs-card"><span class="tag o">Excavation &amp; drainage</span><h3>Seal-Tech Excavation</h3></div><div class="rs-card"><span class="tag o">Flooring &amp; carpet</span><h3>Steprac Flooring</h3></div><div class="rs-card"><span class="tag o">Furniture refurbishment</span><h3>Ashley Clawson Furniture Refurbishment</h3></div><div class="rs-card"><span class="tag o">Real estate</span><h3>Ashley Wolthuis, RE/MAX Associates</h3></div><div class="rs-card"><span class="tag o">Real estate</span><h3>Hope Naylor, Besst Realty Group</h3></div></div>
+  <p class="rs-sub">When a job is outside what we do, we point you to independent local businesses we trust. Customers see the full list, with names and contact details, in the customer portal.</p>
+  <div class="rs-grid3"><div class="rs-card"><span class="tag o">Electrician</span><h3>Electrician</h3><p class="muted-s">Names and contact details are in the customer portal.</p></div><div class="rs-card"><span class="tag o">Excavation &amp; drainage</span><h3>Excavation &amp; drainage</h3><p class="muted-s">Names and contact details are in the customer portal.</p></div><div class="rs-card"><span class="tag o">Flooring &amp; carpet</span><h3>Flooring &amp; carpet</h3><p class="muted-s">Names and contact details are in the customer portal.</p></div><div class="rs-card"><span class="tag o">Furniture refurbishment</span><h3>Furniture refurbishment</h3><p class="muted-s">Names and contact details are in the customer portal.</p></div><div class="rs-card"><span class="tag o">Real estate agents</span><h3>Real estate agents</h3><p class="muted-s">Names and contact details are in the customer portal.</p></div></div>
   <p class="rs-policy">Nobody pays to be listed, and we don't receive referral fees. These are independent businesses: you arrange pricing and services directly with them, and we don't guarantee their work. Customers can find full contact details in the <a href="https://yesicanfixthat.github.io/office/portal.html">customer portal</a>.</p>
+  <div class="rs-card rs-apply" id="apply">
+    <h3>Are you a local pro? Apply to be on our list</h3>
+    <p>We only list independent businesses we'd send our own family to. There's no fee to be listed and we never take referral money. Tell us about your business and we'll be in touch.</p>
+    <form id="pa-form">
+      <div class="rs-two" style="gap:0 20px">
+        <div><label for="pa-biz">Business name</label><input id="pa-biz" required autocomplete="organization"></div>
+        <div><label for="pa-trade">Trade</label><input id="pa-trade" required placeholder="Electrician, plumber, roofer…"></div>
+        <div><label for="pa-name">Your name</label><input id="pa-name" autocomplete="name"></div>
+        <div><label for="pa-phone">Phone</label><input id="pa-phone" type="tel" autocomplete="tel"></div>
+        <div><label for="pa-email">Email</label><input id="pa-email" type="email" autocomplete="email"></div>
+        <div><label for="pa-web">Website or Google page</label><input id="pa-web" type="url" placeholder="https://"></div>
+      </div>
+      <label for="pa-area">Areas you serve</label><input id="pa-area" placeholder="Ogden Valley, North Ogden, Weber County…">
+      <div class="row" style="margin-top:10px;gap:18px;flex-wrap:wrap"><label class="rs-check"><input type="checkbox" id="pa-lic"> Licensed for my trade</label><label class="rs-check"><input type="checkbox" id="pa-ins"> Insured</label></div>
+      <label for="pa-note">Anything else we should know?</label><textarea id="pa-note" rows="3"></textarea>
+      <input type="text" id="pa-hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <button class="btn" type="submit" style="margin-top:12px;border:0;cursor:pointer">Send my application</button>
+      <p class="rs-msg" id="pa-msg" role="status"></p>
+    </form>
+  </div>
 </div></section>
 
 <section class="block rs-alt" id="new-homeowners"><div class="wrap">
@@ -268,6 +294,14 @@
        else m.textContent=(d&&d.error)||'Something went wrong. Please try again.'})
      .catch(function(){b.disabled=false;m.textContent='Something went wrong. Please try again, or text us at (385) 525-5600.'});
     if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'signup-weekly',event:true});});
+  /* Pros We Trust application */
+  document.getElementById('pa-form').addEventListener('submit',function(e){e.preventDefault();
+    var v=function(id){return document.getElementById(id).value.trim()},m=document.getElementById('pa-msg'),b=this.querySelector('button');
+    b.disabled=true;m.textContent='Sending…';
+    fetch(FN,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'pro_apply',business:v('pa-biz'),trade:v('pa-trade'),contact:v('pa-name'),phone:v('pa-phone'),email:v('pa-email'),website:v('pa-web'),area:v('pa-area'),licensed:document.getElementById('pa-lic').checked,insured:document.getElementById('pa-ins').checked,note:v('pa-note'),hp:v('pa-hp')})})
+     .then(function(r){return r.json()}).then(function(d){b.disabled=false;if(d&&d.ok){m.textContent='Thank you! We got your application and will be in touch.';document.getElementById('pa-form').reset()}else m.textContent=(d&&d.error)||'Something went wrong. Please try again.'})
+     .catch(function(){b.disabled=false;m.textContent='Something went wrong. Please try again, or text us at (385) 525-5600.'});
+    if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'pro-apply',event:true});});
   /* Latest weekly home checks (this week and the 4 before it) */
   var K='sb_publishable_CGRtG8cY_M8vEnnJOSX_Cg_z3jUVkCD';
   fetch('https://yhcinsqiqernsqussjgb.supabase.co/rest/v1/rpc/library_public_weeks',{method:'POST',headers:{apikey:K,'Content-Type':'application/json'},body:'{}'})

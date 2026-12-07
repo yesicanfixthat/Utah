@@ -367,3 +367,9 @@ img { max-width: 100%; }
 @media (max-width: 560px) { .yr { grid-template-columns: 1fr; } }
 .rs-thumb { flex: none; width: 90px; height: auto; border: 1px solid var(--line); border-radius: 4px; box-shadow: 0 3px 8px rgba(21,35,58,.15); background: #fff; }
 .rs-dl { align-items: center; }
+.rs-apply { margin-top: 22px; border: 2px solid var(--mid); }
+.rs-apply input, .rs-apply textarea { font: inherit; font-size: 17px; width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); }
+.rs-apply label { display: block; font-weight: 700; margin: 10px 0 4px; font-size: 16px; }
+.rs-apply .rs-check { display: flex; align-items: center; gap: 8px; font-weight: 600; margin: 0; }
+.rs-apply .rs-check input { width: 22px; height: 22px; }
+.rs-apply .row { display: flex; }
