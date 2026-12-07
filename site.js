@@ -31,3 +31,23 @@
   s.innerHTML = 'Proud sponsor of <a href="https://ogdenvalleyevent.com/" target="_blank" rel="noopener">Ogden Valley Info &amp; Events</a> &middot; Proud sponsor of <a href="https://www.facebook.com/groups/soulfulwib" target="_blank" rel="noopener">Soulful Women</a>';
   wrap.appendChild(s);
 })();
+
+// Homeowner Resources menu + phone Menu button (added Dec 2026)
+(function () {
+  var nav = document.getElementById('main-nav');
+  if (!nav) return;
+  var btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'menu-toggle';
+  btn.setAttribute('aria-controls', 'main-nav'); btn.setAttribute('aria-expanded', 'false');
+  btn.innerHTML = '&#9776; Menu';
+  nav.parentNode.insertBefore(btn, nav);
+  btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.nav-drop[open]').forEach(function (d) {
+      if (!d.contains(e.target) && window.innerWidth > 820) d.removeAttribute('open');
+    });
+  });
+})();
