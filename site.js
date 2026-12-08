@@ -51,3 +51,17 @@
     });
   });
 })();
+
+
+// Metricool website stats (Yes I Can Fix That UT brand). Added Dec. 7, 2026.
+// Skips private sign-in, office, admin and member-portal pages.
+(function () {
+  var p = location.pathname.toLowerCase();
+  if (/(admin|office|portal|my-home|myhome|seth|dashboard|login|signin|account)/.test(p)) return;
+  if (location.hash.indexOf('access_token') !== -1) return;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://tracker.metricool.com/resources/be.js';
+  s.onload = function () { if (window.beTracker) window.beTracker.t({ hash: 'be2106d9666316b14e9b93986166938c' }); };
+  document.head.appendChild(s);
+})();
