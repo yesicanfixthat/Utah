@@ -1,6 +1,6 @@
 # Yes, I Can Fix That — Website
 
-Website for **Yes, I Can Fix That**, a family and veteran-owned handyman business serving Ogden Valley and northern and western Weber County, Utah. Phone: (801) 917-4442.
+Website for **Yes, I Can Fix That**, a family and veteran-owned handyman business serving Ogden Valley and northern and western Weber County, Utah. Call or text: (385) 525-5600.
 
 It's a plain static site (HTML, CSS and a little JavaScript), so no build step is needed. GitHub Pages can host it for free.
 

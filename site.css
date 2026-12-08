@@ -399,3 +399,22 @@ section.block:has(> .wrap > details.rs-fold){padding-top:14px;padding-bottom:14p
   .rs-latest .rs-post h3{font-size:19px;margin:4px 0}
   .rs-latest .rs-post p{font-size:15px;margin:0}
 }
+
+/* Seth's Tool Picks */
+.tp-disc{font-size:.9rem;color:var(--muted);margin:.5rem 0 0}
+.tp-toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.tp-toc a{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;text-decoration:none;color:var(--ink);font-weight:600}
+.tp-group{margin:28px 0}
+.tp-group h2{font-family:var(--display);text-transform:uppercase;color:var(--spruce);font-size:1.8rem;margin:0 0 4px}
+.tp-intro{color:var(--muted);margin:0 0 12px}
+.tp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.tp-item{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:16px;display:flex;flex-direction:column}
+.tp-item h3{margin:0 0 6px;font-size:1.15rem}
+.tp-item p{margin:0 0 8px;line-height:1.5}
+.tp-read{font-size:.92rem;color:var(--muted)}
+.tp-buy{margin-top:auto;align-self:flex-start;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:6px;padding:10px 16px}
+.tp-box{background:var(--note-bg);border-left:5px solid var(--accent);border-radius:8px;padding:16px 20px;margin:22px 0}
+.tp-box h2{margin:0 0 8px;font-family:var(--display);text-transform:uppercase;color:var(--spruce)}
+.tp-box ul{margin:0;padding-left:20px;line-height:1.8}
+.tp-box li a{margin-left:6px}
+.tp-more{margin:10px 0 0;font-weight:700}
